@@ -1,0 +1,42 @@
+{
+    "name": "bulwark-desktop-linux",
+    "version": "0.1.0",
+    "private": true,
+    "description": "Native GTK 4 / Libadwaita Linux desktop prototype for Bulwark Mail (via GTKX, zero WebView)",
+    "license": "AGPL-3.0-only",
+    "type": "module",
+    "scripts": {
+        "dev": "gtkx dev",
+        "build": "gtkx build",
+        "codegen": "gtkx codegen",
+        "typecheck": "gtkx codegen && tsc",
+        "start": "node dist/bundle.mjs",
+        "start:demo": "BULWARK_DEMO=1 node dist/bundle.mjs",
+        "deploy": "gtkx deploy",
+        "test": "vitest run",
+        "test:unit": "vitest run --config vitest.unit.config.ts"
+    },
+    "allowScripts": {
+        "@swc/core": true,
+        "esbuild": true
+    },
+    "dependencies": {
+        "@gtkx/cairo": "^1.6.1",
+        "@gtkx/css": "^1.6.1",
+        "@gtkx/react": "^1.6.1",
+        "@gtkx/runtime": "^1.6.1",
+        "react": "^19.3.1",
+        "zustand": "^5.1.0"
+    },
+    "devDependencies": {
+        "@gtkx/cli": "^1.6.1",
+        "@gtkx/config": "^1.6.1",
+        "@gtkx/mcp": "^1.6.1",
+        "@gtkx/testing": "^1.6.1",
+        "@types/node": "^26.6.11",
+        "@types/react": "^19.3.3",
+        "typescript": "^7.0.2",
+        "vite": "^8.4.0",
+        "vitest": "^5.1.2"
+    }
+}

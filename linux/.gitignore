@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+.gtkx/
+.claude/
+.mcp.json
+AGENTS.md
+CLAUDE.md
+*.log
