@@ -1,0 +1,32 @@
+{
+    "compilerOptions": {
+        "target": "ESNext",
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
+        "jsx": "react-jsx",
+        "strict": true,
+        "skipLibCheck": true,
+        "resolveJsonModule": true,
+        "lib": ["ESNext", "DOM"],
+        "types": ["node", "react"],
+        "noEmit": true,
+        "paths": {
+            "@gtkx/gi/*": ["./node_modules/.gtkx/gi/*/index.d.ts", "./node_modules/.gtkx/gi/*.d.ts"],
+            "@gtkx/jsx/*": ["./node_modules/.gtkx/jsx/*/index.d.ts", "./node_modules/.gtkx/jsx/*.d.ts"],
+            "react": ["./node_modules/@types/react/index.d.ts"],
+            "zustand": ["./node_modules/zustand/index.d.ts"],
+            "expo-secure-store": ["./src/shims/secure-store.ts"],
+            "@react-native-async-storage/async-storage": ["./src/shims/async-storage.ts"],
+            "react-native": ["./src/shims/react-native.ts"],
+            "expo-crypto": ["./src/shims/crypto.ts"],
+            "expo-file-system": ["./src/shims/file-system.ts"],
+            "expo-file-system/legacy": ["./src/shims/file-system.ts"],
+            "expo-constants": ["./src/shims/constants.ts"],
+            "expo-web-browser": ["./src/shims/web-browser.ts"],
+            "expo-localization": ["./src/shims/localization.ts"],
+            "@react-native-community/netinfo": ["./src/shims/netinfo.ts"],
+            "react-native-sse": ["./src/shims/sse.ts"]
+        }
+    },
+    "include": ["src/**/*", "tests/**/*"]
+}
